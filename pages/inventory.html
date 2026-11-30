@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Menu & Inventory | Ruhuna Science Canteen</title>
+  <link rel="stylesheet" href="../css/shared.css" />
+  <link rel="stylesheet" href="../css/inventory.css" />
+</head>
+<body data-page="inventory">
+  <div id="navbar-placeholder"></div>
+
+  <main class="inventory-container">
+    <header class="inventory-header">
+      <div>
+        <h1>Daily Menu &amp; Inventory</h1>
+        <p class="subtitle">Manage daily canteen stock, low-stock alerts, and item availability.</p>
+      </div>
+      <div class="summary-cards">
+        <div class="summary-card">
+          <span class="summary-label">Total Items</span>
+          <strong id="totalItemsCount">0</strong>
+        </div>
+        <div class="summary-card warning">
+          <span class="summary-label">Low Stock (&le; 10)</span>
+          <strong id="lowStockCount">0</strong>
+        </div>
+        <div class="summary-card danger">
+          <span class="summary-label">Out of Stock</span>
+          <strong id="outOfStockCount">0</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="controls-bar">
+      <div class="filter-group" id="categoryFilters">
+        <button type="button" class="filter-btn active" data-category="All">All Meals</button>
+        <button type="button" class="filter-btn" data-category="Breakfast">Breakfast</button>
+        <button type="button" class="filter-btn" data-category="Lunch">Lunch</button>
+        <button type="button" class="filter-btn" data-category="Short Eats">Short Eats</button>
+        <button type="button" class="filter-btn" data-category="Beverages">Beverages</button>
+      </div>
+
+      <div class="search-actions">
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search menu item..."
+        />
+        <button type="button" id="resetDefaultBtn" class="btn btn-secondary">
+          Reset Default Stock
+        </button>
+      </div>
+    </section>
+
+    <section class="add-item-box">
+      <h2>Add / Restock Menu Item</h2>
+      <form id="addItemForm" class="add-item-form">
+        <input
+          type="text"
+          id="itemName"
+          placeholder="Item name (e.g., Egg Roll)"
+          required
+        />
+        <select id="itemCategory" required>
+          <option value="Breakfast">Breakfast</option>
+          <option value="Lunch">Lunch</option>
+          <option value="Short Eats">Short Eats</option>
+          <option value="Beverages">Beverages</option>
+        </select>
+        <select id="itemDiet">
+          <option value="Vegetarian">Vegetarian</option>
+          <option value="Non-vegetarian">Non-vegetarian</option>
+        </select>
+        <input
+          type="number"
+          id="itemPrice"
+          placeholder="Price (Rs.)"
+          min="1"
+          step="1"
+          required
+        />
+        <input
+          type="number"
+          id="itemStock"
+          placeholder="Initial Stock"
+          min="0"
+          step="1"
+          required
+        />
+        <button type="submit" class="btn btn-primary">+ Save Item</button>
+      </form>
+    </section>
+
+    <section class="table-card">
+      <div class="table-wrapper">
+        <table class="inventory-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Category</th>
+              <th>Diet</th>
+              <th>Price</th>
+              <th>Stock Qty</th>
+              <th>Status</th>
+              <th>Stock Controls</th>
+            </tr>
+          </thead>
+          <tbody id="inventoryTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/shared.js"></script>
+  <script src="../js/inventory.js"></script>
+</body>
+</html>

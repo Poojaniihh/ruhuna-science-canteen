@@ -5,19 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ruhuna Science Canteen</title>
   <link rel="stylesheet" href="../css/orders.css">
+  <link rel="stylesheet" href="../css/shared.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header class="navbar">
-    <div class="brand"><span class="brand-icon">🍽️</span><div><strong>Ruhuna Science Canteen</strong><small>Faculty of Science • University of Ruhuna</small></div></div>
-    <nav>
-      <button class="nav-btn" data-page="customize">Customize Meal</button>
-      <button class="nav-btn active" data-page="token">Pickup Token</button>
-      <button class="nav-btn" data-page="orders">Order History</button>
-    </nav>
-    <div class="user"><span class="avatar">RC</span><span>SC/2023/13482</span></div>
-  </header>
+  <div id="navbar-placeholder"></div>
 
   <main>
     <!-- PAGE 3: CUSTOMIZE MEAL -->
@@ -74,7 +67,9 @@
         <tr><td><strong>#RSC-072</strong></td><td>Nov 19 • 1:00 PM</td><td>1× Rice &amp; Curry (Veg),<br>1× Iced Coffee</td><td>Cash at Counter</td><td>Rs. 300.00</td><td><span class="completed">Completed</span></td><td><button class="small-btn light" data-reorder>Re-Order</button></td></tr></tbody></table></div></div>
     </section>
   </main>
+  <div id="footer-placeholder"></div>
   <div id="toast" class="toast"></div>
+  <script src="../js/shared.js" defer></script>
   <script src="../js/orders.js"></script>
 </body>
 </html>

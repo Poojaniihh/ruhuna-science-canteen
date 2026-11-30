@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/shared.css">
+
+</head>
+<body>
+    <div class="login-container">
+       
+        <!-- left side -->
+       
+        <div class="info-side">
+           <span class="badge">University of Ruhuna Faculty of Science</span>
+           <h1>University of Ruhuna <br> <span>Science Canteen </span></h1>
+           <p>Browse daily meals, pre-order your lunch between lectures, and pick up your meal with a QR token without waiting in long queues</p>
+        
+            <div class="info-cards">
+                <div class="info-box"> <h3>12:00-1:00</h3> <p>Sheduled lunch Pickup Slots</p></div>
+                <div class="info-box"><p>Student & Staff</p></div>
+            </div>
+        </div> 
+    
+
+        <!-- right side "login" -->
+
+        <div class="form-side">
+            <div class="form-box">
+                <h1>Sign In To Portal</h1>
+                
+
+                <!-- login form -->
+                <form id="login-form">
+                    
+                    <!--Student Login-->
+
+                    <div class="student-login">
+                        <div class="form-group">
+                            <lable class="form-lable" for="student-id">Student Registration Number</lable>
+                            <input type="text" id="student-id" placeholder="SC/XX/20XX/XXXXX" required>
+                        </div>
+                        <div class="form-group">
+                            <lable class="form-lable" for="student-password">Password</lable>
+                            <input type="password" id="student-password" placeholder="Enter your Password" required>
+                        </div>        
+                    </div>
+
+
+                    <!--Remember me & reset password-->
+                    <div class="help-option">
+                        
+                            <label class="checkbox-label"><input type="checkbox" class="remember-me" checked /> Keep me signed in</label>
+                        
+                        
+                            <a href="password-reset.html" class="reset-link" onclick="openResetModal(event)">Reset Password</a>
+                        
+                    </div>
+
+                    <!--submit button-->
+                    <button type="submit" class="button-signin">Sign In to Daily Menu  </button>
+
+                </form>
+
+                <p class="registration">If you haven't an account <a href="../page/register.html">clik here to register</a></p>
+
+                <hr class="divider">
+            
+                <button type="button" class="staff-login-button" onclick="window.location.href='../pages/staff-login.html'">Canteen Staff Login →</button>
+
+            </div>
+        </div> 
+    </div>
+</body>
+</html>
