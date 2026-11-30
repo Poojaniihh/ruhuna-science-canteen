@@ -3,11 +3,7 @@
 // PROJECT ROOT
 // ========================================
 
-const projectRoot = new URL(
-    "../",
-    document.currentScript.src
-);
-
+const projectRoot = new URL("../",document.currentScript.src);
 
 // ========================================
 // NAVIGATION ROUTES
@@ -17,6 +13,7 @@ const routes = {
 
     home: "index.html",
     menu: "pages/menu.html",
+    qr: "pages/oders.html",
     about: "pages/about.html",
     contact: "pages/contact.html",
     cart: "pages/menu.html#cart"
