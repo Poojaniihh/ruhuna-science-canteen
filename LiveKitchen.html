@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Kitchen Board</title>
+    <link rel="stylesheet" href="LiveKitchen.css">
+</head>
+<body>
+    <div class="frame">
+        <div class="sidebar">
+            <span class="badge">ADMIN POS</span>
+            <h1>Science Canteen</h1>
+            <p>University of Ruhuna</p>
+
+            <div class="menu">
+                <a href="LiveKitchen.html" class="menu-link1 active">Live Order Queue <span class="num">12</span></a>
+                <a href="CounterQR.html" class="menu-link">Counter QR Handover <span>&rarr;</span></a>
+                <a href="#" class="menu-link">Daily Menu Stock <span class="num">8</span></a>
+            </div>
+
+            <div class="bottom">
+                <button class="box" onclick="canteenOpen(this)">Canteen Open </button>
+                
+                <button class="view" onclick="window.location.href='#'"> Switch to Student View</button>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="top">
+                <h1>Live Kitchen & Pickup Board</h1>
+                <button onclick="window.location.href='CounterQR.html'">Open QR Scanner / POS&rarr;</button>
+            </div>
+            <div class="cards">
+                <div class="card"><small>New Orders</small><span><input type="text" class="c1" value="12"></span></div>
+                <div class="card"><small>Preparing</small><span><input type="text" class="c2" value="05"></span></div>
+                <div class="card"><small>Ready at Counter</small><span><input type="text" class="c3" value="03"></span></div>
+                <div class="card"><small>Today's Revenue</small><span><input type="text" class="c4" value="Rs.18,450"></span></div>
+            </div>
+
+            <div class="board">
+
+                    <div class="column">
+
+                        <div class="order"><h3>NEW ORDERS(12)</h3><label class="red">Action Needed</label></div>
+                        
+                        <div class="boxes1">
+                        
+                                <div class="head"><h4>#RSC-105</h4><span class="time1">12:15 PM</span></div>
+                                <p>SC/2022/12910 &bull; Cash Pending</p>
+                                <ul>
+                                    <li>&bull; 2&times; Rice & Curry (Chicken)</li>
+                                    <li>&bull; 2&times; Iced Coffee</li>
+                                </ul>
+                                <button class="btn1" onclick="acceptOrder(this)">Accept into Kitchen&rarr;</button> 
+                            
+                        </div>
+
+                        <div class="boxes1">
+                            
+                                <div class="head"><h4>#RSC-106</h4><span class="time1">12:30 PM</span></div>
+                                <p>Staff: Dr.Perera &bull; Paid Online</p>
+                                <ul>
+                                    <li>&bull; 1&times; Veg Fried Rice (Less Spicy)</li>
+                                </ul>
+                                <button class="btn1" onclick="acceptOrder(this)">Accept into Kitchen&rarr;</button> 
+                        </div>
+                        <div class="black1">Moved #RSC-105 to Preparing &check;</div>
+                    </div>
+
+                    <div class="column">
+                        <div class="order"><h3>PREPARING(5)</h3><label class="yellow">In Kitchen</label></div>
+                        
+                        <div class="boxes2">
+                            
+                                <div class="head"><h4>#RSC-104</h4><span class="time2">12:15 PM</span></div>
+                                <p>SC/2023/13482 &bull; Rs. 570.00 Cash</p>
+                                <ul>
+                                    <li>&bull; 1&times; Chicken Fried Rice</li>
+                                    <li>&bull; 1&times; Rice & Curry (Fish)</li>
+                                </ul>
+                                <button class="btn2" onclick="readyOrder(this)">Make Ready for Pickup &check;</button>                       
+                        </div>
+                        <div class="black2">#RSC-104 Ready for Pickup! &check;</div>
+                    </div>
+
+                    <div class="column">
+                        <div class="order"><h3>READY FOR PICKUP(3)</h3><label class="green">At Counter</label></div>
+                        
+                        <div class="boxes3">
+                            
+                                <div class="head"><h4>#RSC-101</h4><span class="time3">12:00 PM</span></div>
+                                <p>SC/2023/13109 &bull; Paid Online</p>
+                                <ul>
+                                    <li>&bull; 1&times; String Hoppers (10 pcs)</li>
+                                    
+                                </ul>
+                                <button class="btn3" onclick="window.location.href='CounterQR.html'">Verify QR & Handover</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="LiveKitchen.js"></script>
+</body>
+</html>
