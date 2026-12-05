@@ -1,11 +1,11 @@
 # Canteen Management System 🍽️
 
-A web-based Canteen Management System developed as a university group assignment using HTML, CSS, and Java.
+A web-based Canteen Management System developed as a university group assignment using HTML, CSS, and JavaScript.
 
 ## Technologies Used
 - HTML
 - CSS
-- Java
+- JavaScript
 
 ## Project Description
 The Canteen Management System aims to simplify daily canteen operations by providing an easy way to manage food items, customer orders, and other canteen activities.
