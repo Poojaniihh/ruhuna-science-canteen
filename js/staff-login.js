@@ -32,6 +32,6 @@ document.addEventListener("DOMContentLoaded", () => {
         errorMsg.textContent = "";
         
         //link LiveKitchen.html 
-        window.location.href = "LiveKitchen.html";
+        window.location.href = "../pages/LiveKitchen.html";
     });
 });
