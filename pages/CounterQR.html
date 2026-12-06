@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter QR Scanner</title>
+    <link rel="stylesheet" href="CounterQR.css">
+</head>
+<body>
+    <div class="frame">
+
+        <div class="sidebar">
+            <span class="badge">ADMIN POS</span>
+            <h1>Science Canteen</h1>
+            <p>University of Ruhuna</p>
+
+            <div class="menu">
+                <a href="LiveKitchen.html" class="menu-link1">Live Order Queue <span class="num">12</span></a>
+                <a href="CounterQR.html" class="menu-link2 active">Counter QR Handover <span>&rarr;</span></a>
+                <a href="dailyStock.html" class="menu-link3">Daily Menu Stock <span class="num">8</span></a>
+            </div>
+
+            <div class="bottom">
+                <button class="view" onclick="window.location.href='login.html'"> Switch to Student View</button>
+            </div>
+        </div>
+
+        <div class="main">
+
+            <div class="top">
+                <h1>Counter QR Scanner & Order Handover</h1>             
+            </div>
+
+            <div class="board">
+
+                <div class="column1">
+
+                    <div class="scanner">
+                        <div class="QR">Webcam / Barcode Scanner Active</div>
+                        <p>Or enter Token ID manually:</p>
+                    
+                        <div class="btn">
+                            <input type="text" class="btn1" value="#RSC-104">
+                            <button class="btn2" onclick="lookupToken(this)">Lookup</button>
+                        </div>
+                        <div class="black4">Token #RSC-104 Loaded</div>
+                    </div>
+                    
+                </div>
+
+                <div class="column2">
+                    
+                        <label class="l1">TOKEN VERIFIED</label>
+                        
+                        <div class="head">
+                            <h1>Order #RSC-104</h1>
+                            <div class="time">Pickup: 12:15 PM</div>
+                        </div>
+
+                    <div class="cus">Customer: <b>Rohan Chathurka</b> (Student ID: <b>SC/2023/13482</b>)</div>
+
+                    <dl>
+                        <dd>1&times; Chicken Fried Rice<span class="price">Rs.350.00</span></dd>
+                        <dd>1&times; Rice & Curry (Fish)<span class="price">Rs.220.00</span></dd>
+                    </dl>
+
+                    <h2>Collect Cash at Counter<span class="amount">Rs. 570.00</span></h2>
+
+                    <button class="confirm" onclick="confirmPayment(this)">Confirm Payment & Complete Handover &check;</button>
+                    <div class="black3">Payment Confirm & Order #RSC-104 Hand Over! &check;</div>
+
+                    
+                </div>
+                
+
+            </div>
+
+
+        </div>
+
+    </div>
+    <script src="CounterQR.js"></script>
+</body>
+</html>
