@@ -1,37 +1,15 @@
-let links = document.querySelectorAll('.menu-link1');
+//sidebar links
+
+let links = document.querySelectorAll('.menu a');
 
 links.forEach(link =>{
     link.addEventListener('click',function(){
-        links.forEach(l =>l.classlist.remove('active'));
-        this.classlist.add('active');
+        links.forEach(l =>l.classList.remove('active'));
+        link.classList.add('active');
     });
 });
 
- function acceptOrder(btn){
-            const column = btn.closest('.column');
-            const strip = column.querySelector('.black1');
-
-            strip.classList.add('show');
-
-            btn.disabled = true;
-
-            setTimeout(function(){
-                strip.classList.remove('show');
-            },3000);
-        }
-
-function readyOrder(btn){
-            const column = btn.closest('.column');
-            const strip = column.querySelector('.black2');
-
-            strip.classList.add('show');
-            
-            btn.disabled = true;
-
-            setTimeout(function(){
-                strip.classList.remove('show');
-            },3000);
-        }
+//Open or Closed
 
 function canteenOpen(btn){
             if(btn.textContent.trim() ==='Canteen Open'){
@@ -42,3 +20,44 @@ function canteenOpen(btn){
                 btn.classList.remove('closed');
             }
         }
+
+//accept order
+
+let newOrders=12;
+let preparing=5;
+
+let acceptBtn=document.querySelectorAll('.accept-btn');
+
+acceptBtn.forEach(function(btn){
+    
+    btn.addEventListener('click',function(){
+        
+        alert("Moved to Preparing!");
+
+        newOrders=newOrders-1;
+        preparing=preparing+1;
+
+    document.getElementById('newCount').value=String(newOrders).padStart(2,'0');
+    document.getElementById('preparingCount').value=String(preparing).padStart(2,'0');
+    });
+});
+
+//make ready
+
+let preparingOrder=5;
+let ready=3;
+
+let readyBtn=document.querySelectorAll('.ready-btn');
+
+readyBtn.forEach(function(btn){
+    btn.addEventListener('click',function(){
+
+        alert("Order Ready for Pickup!");
+
+        preparingOrder=preparingOrder-1;
+        ready=ready+1;
+
+    document.getElementById('preparingCount').value=String(preparingOrder).padStart(2,'0');
+    document.getElementById('readyCount').value=String(ready).padStart(2,'0');
+    });
+});
