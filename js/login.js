@@ -26,7 +26,6 @@ loginForm.addEventListener("submit", function (event) {
     return;
   }
 
-  // 3. Register wela inna user kenek nam e password eka check karanawa (Optional check)
   const savedUser = JSON.parse(localStorage.getItem("rsc_user_" + studentId));
   if (savedUser && savedUser.password !== password) {
     alert("Incorrect password! Please try again.");
