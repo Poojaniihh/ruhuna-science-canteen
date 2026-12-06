@@ -8,20 +8,72 @@ body{
     justify-content: center;
     padding: 0;
     margin: 0;
-    background-color:;
+    background-color: rgba(195, 234, 244, 0.3);
+}
+
+h1{
+    
+}
+
+.reg-container{
+    text-align:center;
+    margin:20px 20px 30px 20px;
+    padding: 10px;
+    display:grid;
+    align-items:cnter;
+    background-color:rgba(195, 234, 244, 0.5);
+    border-radius: 20px;
+}
+
+.reg-form-container{
+    text-align:left;
+}
+
+.reg-form-container h2{
+    margin: 5px 0px 0px 0px;
+}
+
+.reg-form-container p{
+    margin-bottom: 10px;
+    width: bold;
 }
 
 .reg-form{
-    background-color: rgba(179, 225, 232, 0.445);
+    background-color: rgba(77, 86, 89, 0.221);
     padding:10px;
     justify-content: center;
     font-size:16px;
     display: flex;
     flex-direction: column;
+    border-radius: 10px;
+}
+.reg-form lable{
+    text-align: left;
+    margin: 10px 0px 2px 0px;
+    font-size: 16px;
+}
+
+.reg-form input{
+    border-radius: 20px;
+    width: 100%;
+    padding: 12px 14px;
+    box-sizing: border-box;
 }
 
 .reg-btn{
     margin:20px 10px;
-    justify-content:center;
-    display:flex;
+    padding:5px;
+    border-radius: 20px;
+    background-color: #5c14147b;
+    font-weight: bold;
+    font-size: 16px;
+    width: 50%;
+    display:block;
+    
+    
+}
+
+.reg-btn:hover{
+     background-color: #5c1414;
+    color: white;
 }

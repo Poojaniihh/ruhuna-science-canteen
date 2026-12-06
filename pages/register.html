@@ -7,38 +7,40 @@
     <link rel="stylesheet" href="../css/register.css">
 </head>
 <body>
-    <div>
-        <div>
-            <div>University of Ruhuna Faculty of Science</div>
+    <div class="reg-container">
+        <div class="reg-form-container">
+            <div><h1>University of Ruhuna Faculty of Science</h1></div>
             <h2>Register to Science Canteen</h2>
             <p>Create your Account to Countinue</p>
         </div>
         
-        <div>
+        <div class="reg-form-container">
             <!--Registration Form-->
             <form class="reg-form" action="register.html">
-                <lable>Full  Name</lable>
-                <input type="text" >
+                <lable>Full Name</lable>
+                <input type="text" placeholder="Enter your Full Name" >
 
-                <lable>Registration Number</lable>
-                <input type="text">
+                <lable>Enter your Registration Number</lable>
+                <input type="text" placeholder="SC/XX/20XX/XXXXX">
 
-                <lable>University Email</lable>
-                <input type="email">
+                <lable> E-mail Address</lable>
+                <input type="email" placeholder="Enter Your Email Address">
 
                 <lable>Password</lable>
-                <input type="password">
+                <input type="password" placeholder="Enter your password">
 
-                <label>Confirem Password</label>
-                <input type="password">
+                <lable>Confirm Password</lable>
+                <input type="password" placeholder="Confirm your password">
 
-                <button class="reg-btn"type="submit">Register</button>
+                <button class="reg-btn" type="submit">Register</button>
             </form>
+
+            <p>Already have an account? <a href="../pages/login.html">Click here to Login</a></p>
 
         </div>
 
     </div>
 
-    
+    <script src="../js/register.js"
 </body>
 </html>
