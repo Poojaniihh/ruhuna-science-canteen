@@ -6,11 +6,20 @@ function showPage(pageName) {
   document.querySelectorAll('.nav-btn').forEach(button => {
     button.classList.toggle('active', button.dataset.page === pageName);
   });
+
+  // Keep the URL hash and the navbar highlight in sync
+  history.replaceState(null, '', pageName === 'orders' ? '#orders' : location.pathname);
+  if (typeof setActiveNavigation === 'function') setActiveNavigation();
+
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-document.querySelectorAll('[data-page]').forEach(button => {
-  button.addEventListener('click', () => showPage(button.dataset.page));
+// Open Order History when arriving from the navbar (oders.html#orders)
+if (location.hash === '#orders') showPage('orders');
+
+// Navbar "Order History" clicked while already on this page
+window.addEventListener('hashchange', () => {
+  if (location.hash === '#orders') showPage('orders');
 });
 
 // Meal customization

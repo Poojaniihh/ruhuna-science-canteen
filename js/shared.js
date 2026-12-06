@@ -14,6 +14,7 @@ const routes = {
     home: "index.html",
     menu: "pages/menu.html",
     qr: "pages/oders.html",
+    history: "pages/oders.html#orders",
     about: "pages/about.html",
     contact: "pages/contact.html",
     cart: "pages/menu.html#cart"
@@ -95,7 +96,12 @@ function setNavigationLinks() {
 
 function setActiveNavigation() {
 
-    const currentPage = document.body.dataset.page;
+    let currentPage = document.body.dataset.page;
+
+// On the orders page, "#orders" means the Order History section (page 5)
+    if (currentPage === "qr" && location.hash === "#orders") {
+        currentPage = "history";
+}
 
     document.querySelectorAll(".nav-links .nav-tab")
         .forEach(link => {
