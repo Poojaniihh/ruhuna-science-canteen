@@ -9,6 +9,7 @@ body{
     padding: 15px;
     }
 
+/*sidebar*/
 .frame{
     display: flex;
     width: 1440px;
@@ -29,6 +30,7 @@ body{
     flex-shrink: 0;
 }
 
+/*sidebar top*/
 .badge{
     color: black;
     background-color: #C9A227;
@@ -54,6 +56,7 @@ body{
     font-size: 12px;
 }
 
+/*sidebar link*/
 .menu{
     margin-top: 35px;
     display: flex;
@@ -71,16 +74,13 @@ body{
     font-size: 14px;
 }
 
-.menu a.active{
+.menu-link1.active,.menu-link2.active,.menu-link3.active{
     background: #C9A227;
     color: black;
     font-weight: bold;
 }
 
-.menu-link{
-    opacity: .7;
-}
-
+/*sidebar bottom*/
 .bottom{
     margin-top: auto;
 }
@@ -106,12 +106,14 @@ body{
    cursor: pointer;
 }
 
+/*main*/
 .main{
     flex: 1;
     padding: 30px 28px;
     min-width: 0;
 }
 
+/*main top*/
 .top{
     display: flex;
     justify-content: space-between;
@@ -128,6 +130,7 @@ body{
     cursor: pointer;
 }
 
+/*order count*/
 .cards{
     display: grid;
     grid-template-columns: repeat(4,1fr);
@@ -147,7 +150,7 @@ body{
     font-size: 13px;
 }
 
-.c1,.c2,.c3,.c4{
+#newCount,#preparingCount,#readyCount,#c4{
     font-size: 26px;
     margin-top: 5px;
     display: block;
@@ -156,21 +159,22 @@ body{
     outline: none !important;
 }
 
-.c1{
+#newCount{
     color: #720909;
 }
-.c2{
+#preparingCount{
     color: #B8961A;
 }
 
-.c3{
+#readyCount{
     color:#157347
 }
 
-.c4{
+#c4{
     color: #720909;
 }
 
+/*main content*/
 .board{
     display: grid;
     grid-template-columns: repeat(3,1fr);
@@ -279,23 +283,12 @@ body{
     font-size: 13px;
 }
 
-.black1,.black2{
-    display: none;
-    background: #494141;
-    color: white;
-    text-align: center;
-}
-
-.black1.show,.black2.show{
-    display: block;
-}
-
-.btn1{
+.accept-btn{
     background: #720909;
     color: white;
 }
 
-.btn2{
+.ready-btn{
     background: #B8961A;
     color: white;
 }
