@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Login - University of Ruhuna Science Canteen</title>
+    <!-- CSS file link -->
+    <link rel="stylesheet" href="../css/staff-login.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Header Banner -->
+        <div class="header-box">
+            <h1>University of Ruhuna<br>Faculty of Science</h1>
+        </div>
+
+        <!-- Login Form Card -->
+        <div class="form-card">
+            <h2>Staff Login to Science Canteen</h2>
+            <p class="subtitle">Enter your credentials to Continue</p>
+
+            <form id="staffLoginForm" novalidate>
+                <div class="input-box-container">
+                    <!-- Staff ID -->
+                    <div class="form-group">
+                        <label for="staffId">Staff ID</label>
+                        <input type="text" id="staffId" name="staffId" placeholder="Enter your Staff ID" required>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                    </div>
+
+                    <!-- Error Message Display -->
+                    <p id="errorMsg" class="error-message"></p>
+
+                    <!-- Login Button -->
+                    <button type="submit" class="login-btn">Login</button>
+                </div>
+            </form>
+
+            <!-- Student Login Link -->
+            <p class="bottom-link">
+                Are you a student? <a href="../pages/login.html">Login here</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- JavaScript file link -->
+    <script src="../js/staff-login.js"></script>
+</body>
+</html>

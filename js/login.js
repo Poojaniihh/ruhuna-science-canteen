@@ -3,6 +3,8 @@ const loginForm = document.getElementById("login-form");
 const studentIdInput = document.getElementById("student-id");
 const passwordInput = document.getElementById("student-password");
 const rememberCheckbox = document.querySelector(".remember-me");
+const errorMsg = document.getElementById("errorMsg");
+
 
 // Form submit
 loginForm.addEventListener("submit", function (event) {
@@ -13,7 +15,8 @@ loginForm.addEventListener("submit", function (event) {
   const keepSignedIn = rememberCheckbox.checked;
 
   //  Student ID
-  if (!studentId.startsWith("SC/")) {
+  const regPattern = /^SC\/[A-Z]{2}\/20\d{2}\/\d{5}$/;
+  if (!regPattern.test(studentId)) {
     alert("Please enter a valid Student Registration Number (e.g. SC/2023/13482)");
     studentIdInput.focus();
     return;
@@ -26,7 +29,6 @@ loginForm.addEventListener("submit", function (event) {
     return;
   }
 
-  // 3. Register wela inna user kenek nam e password eka check karanawa (Optional check)
   const savedUser = JSON.parse(localStorage.getItem("rsc_user_" + studentId));
   if (savedUser && savedUser.password !== password) {
     alert("Incorrect password! Please try again.");

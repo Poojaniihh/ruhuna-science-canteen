@@ -7,34 +7,45 @@
     <link rel="stylesheet" href="../css/register.css">
 </head>
 <body>
-    <div>
-        <div>
-            <div>University of Ruhuna Faculty of Science</div>
+    <div class="reg-container">
+        <div class="reg-form-container-header">
+            <div><h1>University of Ruhuna <br> Faculty of Science</h1></div>
+        
+        </div>
+        
+        <div class="reg-form-container">
+
             <h2>Register to Science Canteen</h2>
-            <p>Create your Account to Countinue</p>
-            
+            <p>Create your Account to Continue</p>
+
             <!--Registration Form-->
-            <form>
-                <lable>Full  Name</lable>
-                <input type="text" >
+            <form class="reg-form" action="register.html">
+                <lable>Full Name</lable>
+                <input type="text" id="fullName" placeholder="Enter your Full Name" >
 
-                <lable>Registration Number</lable>
-                <input type="text">
+                <label>Enter your Registration Number</label>
+                <input type="text" id="student-num" placeholder="SC/XX/20XX/XXXXX">
 
-                <lable>University Email</lable>
-                <input type="email">
+                <label> E-mail Address</label>
+                <input type="email" id="email"placeholder="Enter Your Email Address">
 
-                <lable>Password</lable>
-                <input type="password">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter your password">
 
-                <label>Confirem Password</label>
-                <input type="password">
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword" placeholder="Confirm your password">
+
+                <button class="reg-btn" type="submit">Register</button>
+                
+                <p id="message"></p>
             </form>
+
+            <p>Already have an account? <a href="../pages/login.html">Click here to Login</a></p>
 
         </div>
 
     </div>
 
-    
+    <script src="../js/register.js"></script>
 </body>
 </html>
