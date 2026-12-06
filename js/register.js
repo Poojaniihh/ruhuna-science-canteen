@@ -5,7 +5,7 @@ registerForm.addEventListener("submit", function (event) {
     // stop  refreshing when submit form
     event.preventDefault();
 
-    // Input values tika gannawa
+    // Input values 
     const fullName = document.getElementById("fullName").value.trim();
     const studentNum = document.getElementById("student-num").value.trim().toUpperCase();
     const email = document.getElementById("email").value.trim();
