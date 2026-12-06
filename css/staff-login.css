@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+body {
+    background-color: #541212; /* Deep Maroon Background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+/* Gold Header Box */
+.header-box {
+    background-color: #E3B84F;
+    width: 100%;
+    padding: 22px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.header-box h1 {
+    color: #541212;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+
+/* White Card */
+.form-card {
+    background-color: #FFFFFF;
+    width: 100%;
+    padding: 25px 22px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+}
+
+.form-card h2 {
+    color: #000000;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #222222;
+    font-size: 13.5px;
+    margin-bottom: 18px;
+}
+
+/* Light Blue-Gray Inner Box */
+.input-box-container {
+    background-color: #DCE6F0;
+    padding: 20px 18px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13.5px;
+    color: #111111;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px 15px;
+    border: none;
+    border-radius: 20px;
+    background-color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 13.5px;
+    color: #333333;
+    outline: none;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.form-group input::placeholder {
+    color: #888888;
+}
+
+.form-group input:focus {
+    box-shadow: 0 0 0 2px #541212;
+}
+
+/* Error Message */
+.error-message {
+    color: #B00020;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    margin-bottom: 12px;
+    min-height: 16px;
+}
+
+/* Maroon Login Button */
+.login-btn {
+    width: 45%;
+    padding: 9px 15px;
+    background-color: #541212;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+.login-btn:hover {
+    background-color: #6e1818;
+}
+
+.login-btn:active {
+    transform: scale(0.98);
+}
+
+/* Bottom Link */
+.bottom-link {
+    margin-top: 16px;
+    font-size: 13.5px;
+    color: #111111;
+}
+
+.bottom-link a {
+    color: #4B0082;
+    text-decoration: underline;
+}
+
+.bottom-link a:hover {
+    color: #541212;
+}
