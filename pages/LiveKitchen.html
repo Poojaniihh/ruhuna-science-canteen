@@ -8,16 +8,23 @@
 </head>
 <body>
     <div class="frame">
+
+        <!--sidebar top-->
+
         <div class="sidebar">
             <span class="badge">ADMIN POS</span>
             <h1>Science Canteen</h1>
             <p>University of Ruhuna</p>
+        
+        <!--sidebar link-->
 
             <div class="menu">
                 <a href="LiveKitchen.html" class="menu-link1 active">Live Order Queue <span class="num">12</span></a>
-                <a href="CounterQR.html" class="menu-link">Counter QR Handover <span>&rarr;</span></a>
-                <a href="#" class="menu-link">Daily Menu Stock <span class="num">8</span></a>
+                <a href="CounterQR.html" class="menu-link2">Counter QR Handover <span>&rarr;</span></a>
+                <a href="dailyStock.html" class="menu-link3">Daily Menu Stock <span class="num">8</span></a>
             </div>
+
+        <!--sidebar bottom-->
 
             <div class="bottom">
                 <button class="box" onclick="canteenOpen(this)">Canteen Open </button>
@@ -26,23 +33,31 @@
             </div>
         </div>
 
+        <!--main-->
+
         <div class="main">
+
+        <!--main top-->
+
             <div class="top">
                 <h1>Live Kitchen & Pickup Board</h1>
                 <button onclick="window.location.href='CounterQR.html'">Open QR Scanner / POS&rarr;</button>
             </div>
             <div class="cards">
-                <div class="card"><small>New Orders</small><span><input type="text" class="c1" value="12"></span></div>
-                <div class="card"><small>Preparing</small><span><input type="text" class="c2" value="05"></span></div>
-                <div class="card"><small>Ready at Counter</small><span><input type="text" class="c3" value="03"></span></div>
-                <div class="card"><small>Today's Revenue</small><span><input type="text" class="c4" value="Rs.18,450"></span></div>
+                <div class="card"><small>New Orders</small><span><input type="text" id="newCount" value="12"></span></div>
+                <div class="card"><small>Preparing</small><span><input type="text" id="preparingCount" value="05"></span></div>
+                <div class="card"><small>Ready at Counter</small><span><input type="text" id="readyCount" value="03"></span></div>
+                <div class="card"><small>Today's Revenue</small><span><input type="text" id="c4" value="Rs.18,450"></span></div>
             </div>
+        
+        <!--main content-->
 
             <div class="board">
 
-                    <div class="column">
+                <!--orders-->
 
-                        <div class="order"><h3>NEW ORDERS(12)</h3><label class="red">Action Needed</label></div>
+                    <div class="column">
+                        <div class="order"><h3>NEW ORDERS</h3><label class="red">Action Needed</label></div>
                         
                         <div class="boxes1">
                         
@@ -52,7 +67,7 @@
                                     <li>&bull; 2&times; Rice & Curry (Chicken)</li>
                                     <li>&bull; 2&times; Iced Coffee</li>
                                 </ul>
-                                <button class="btn1" onclick="acceptOrder(this)">Accept into Kitchen&rarr;</button> 
+                                <button class="accept-btn">Accept into Kitchen&rarr;</button> 
                             
                         </div>
 
@@ -63,13 +78,15 @@
                                 <ul>
                                     <li>&bull; 1&times; Veg Fried Rice (Less Spicy)</li>
                                 </ul>
-                                <button class="btn1" onclick="acceptOrder(this)">Accept into Kitchen&rarr;</button> 
+                                <button class="accept-btn">Accept into Kitchen&rarr;</button> 
                         </div>
-                        <div class="black1">Moved #RSC-105 to Preparing &check;</div>
+                        
                     </div>
 
+                <!--preparing-->
+
                     <div class="column">
-                        <div class="order"><h3>PREPARING(5)</h3><label class="yellow">In Kitchen</label></div>
+                        <div class="order"><h3>PREPARING</h3><label class="yellow">In Kitchen</label></div>
                         
                         <div class="boxes2">
                             
@@ -79,10 +96,12 @@
                                     <li>&bull; 1&times; Chicken Fried Rice</li>
                                     <li>&bull; 1&times; Rice & Curry (Fish)</li>
                                 </ul>
-                                <button class="btn2" onclick="readyOrder(this)">Make Ready for Pickup &check;</button>                       
+                                <button class="ready-btn">Make Ready for Pickup &check;</button>                       
                         </div>
-                        <div class="black2">#RSC-104 Ready for Pickup! &check;</div>
+                        
                     </div>
+
+                <!--ready-->
 
                     <div class="column">
                         <div class="order"><h3>READY FOR PICKUP(3)</h3><label class="green">At Counter</label></div>
